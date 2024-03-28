@@ -13,7 +13,7 @@ _**To Add Vansah C# Binder Dependency and Install Necessary Packages in a Projec
 
          *  Selenium.WebDriver
          *  Selenium.WebDriver.ChromeDriver
-         *  OpenQA.Selenium.Winium
+      
 
 ![image](https://github.com/testpointcorp/Vansah-CSharp-Binder/assets/8676199/179ae02c-c776-461d-9455-18c566020560)
 
